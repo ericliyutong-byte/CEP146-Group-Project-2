@@ -23,6 +23,12 @@ Link:
 ## Project Materials
 
 - Research Notes
+- Presentation Script (`presentation-materials/script.md`)
+- Presentation Slides (`presentation-materials/`) *(In progress)*
+
+## Final Discussion Question
+> **As AI coding agents take over more routine programming tasks, how should computer science education and entry-level developer training change to prepare future software engineers?**
+
 - Presentation Script
 - Presentation Slides
 
