@@ -1,33 +1,117 @@
-# Research Notes
+# Research Notes: The Rise of AI Coding Agents
 
-## Topic
+## 1. Introduction
 
-The Rise of AI Coding Agents: Will They Replace Software Developers?
+Artificial intelligence is becoming increasingly important in software development. Tools such as GitHub Copilot and OpenAI Codex are evolving from basic coding assistants into autonomous agents capable of completing programming tasks.
 
-## Background
+This raises an important question: will AI coding agents eventually replace human software developers?
 
-Traditional AI coding assistants provide code suggestions and answer programming questions. Autonomous coding agents can analyze repositories, modify files, execute tests, and create pull requests.
+## 2. Current Event: GitHub Universe 2026
 
-## Benefits
+In October 2026, GitHub announced significant advancements in AI-powered software development at GitHub Universe 2026.
 
-- Automates repetitive programming tasks.
-- Assists with debugging and testing.
-- Accelerates software prototyping.
-- Allows developers to focus on complex problems.
+These developments include:
 
-## Risks
+- **Copilot Fusion:** Selects and coordinates AI models according to programming task requirements.
+- **Copilot Projects:** Coordinates AI-assisted development work across repositories.
+- **Copilot Automations:** Automates recurring development tasks and workflows.
 
-- AI-generated code may contain errors.
-- Potential security vulnerabilities.
-- Overdependence on artificial intelligence.
-- Changes to entry-level programming responsibilities.
+These announcements demonstrate a shift from AI-assisted coding toward more autonomous software development.
 
-## Conclusion
+## 3. How AI Coding Agents Work
 
-AI coding agents are likely to transform software development rather than completely replace programmers. Human developers remain responsible for software design, security, and quality control.
+Unlike traditional coding assistants, AI coding agents can perform multiple development tasks with limited human intervention.
 
-## References
+A typical workflow involves:
 
-- https://github.com/features/copilot
-- https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
-- https://docs.github.com/en/copilot
+1. A developer assigns a programming task.
+2. The AI agent examines the existing codebase.
+3. The agent generates or modifies code.
+4. Automated tests evaluate the changes.
+5. A human developer reviews the proposed changes before merging them.
+
+## 4. Benefits
+
+### Productivity
+
+AI agents can automate repetitive programming tasks, potentially reducing development time.
+
+### Debugging and Testing
+
+AI can assist developers in identifying errors, generating test cases, and proposing fixes.
+
+### Accessibility
+
+Beginner programmers can receive assistance with unfamiliar programming languages and development tools.
+
+### Development Costs
+
+Companies may reduce the amount of manual work required for routine development tasks.
+
+## 5. Risks and Limitations
+
+### Code Accuracy
+
+AI-generated code can contain logical errors or fail to meet project requirements.
+
+### Security
+
+Generated code may introduce vulnerabilities if developers fail to review it properly.
+
+### Overdependence
+
+Excessive reliance on AI may weaken programmers' independent problem-solving skills.
+
+### Employment
+
+Automation may reduce demand for certain repetitive programming responsibilities. However, its long-term impact on software development employment remains uncertain.
+
+## 6. Research Evidence
+
+In July 2025, Model Evaluation and Threat Research (METR) published a study examining AI-assisted software development.
+
+The experiment involved 16 experienced open-source developers completing 246 programming tasks.
+
+The researchers found that developers using early-2025 AI tools took 19% longer to complete their assigned tasks.
+
+This suggests that AI does not automatically improve developer productivity. Its effectiveness depends on the complexity of the task, the developer's experience, and the capabilities of the AI system.
+
+The study examined early-2025 technology and should not be interpreted as proof that all modern AI coding agents reduce productivity.
+
+## 7. Impact on Future Software Developers
+
+AI is likely to change the responsibilities of software developers.
+
+Future programmers may spend more time on:
+
+- Software architecture
+- Code reviewing
+- Cybersecurity
+- System integration
+- Complex problem-solving
+- Managing AI-generated code
+
+Programming fundamentals will remain important because developers must understand, evaluate, and maintain software produced with AI assistance.
+
+## 8. Conclusion
+
+AI coding agents represent a significant development in the software industry. They offer opportunities to automate programming tasks but also introduce challenges involving accuracy, security, and employment.
+
+Rather than completely replacing software developers, AI is more likely to transform how developers work. Human expertise, creativity, and accountability remain essential.
+
+## 9. References
+
+1. GitHub. (2026). GitHub Universe 2026: Evolving every layer of the stack.  
+https://blog.github.com/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/
+
+2. GitHub. (2026). GitHub Universe Recap.  
+https://github.com/events/universe/recap/
+
+3. GitHub. (November 2026). November Enterprise Content Roundup.  
+https://github.com/resources/insights/enterprise-content-roundup-november-26
+
+4. METR. (July 10, 2025). Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity.  
+https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+
+5. METR. (February 24, 2026). We Are Changing Our Developer Productivity Experiment Design.  
+https://metr.org/blog/2026-02-24-uplift-update/
