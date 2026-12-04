@@ -29,9 +29,6 @@ Link:
 ## Final Discussion Question
 > **As AI coding agents take over more routine programming tasks, how should computer science education and entry-level developer training change to prepare future software engineers?**
 
-- Presentation Script
-- Presentation Slides
-
 ## Collaboration
 
 Our team uses GitHub Issues, branches, pull requests, and discussions to manage project development.
