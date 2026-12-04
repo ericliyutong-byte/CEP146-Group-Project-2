@@ -1,0 +1,33 @@
+# Research Notes
+
+## Topic
+
+The Rise of AI Coding Agents: Will They Replace Software Developers?
+
+## Background
+
+Traditional AI coding assistants provide code suggestions and answer programming questions. Autonomous coding agents can analyze repositories, modify files, execute tests, and create pull requests.
+
+## Benefits
+
+- Automates repetitive programming tasks.
+- Assists with debugging and testing.
+- Accelerates software prototyping.
+- Allows developers to focus on complex problems.
+
+## Risks
+
+- AI-generated code may contain errors.
+- Potential security vulnerabilities.
+- Overdependence on artificial intelligence.
+- Changes to entry-level programming responsibilities.
+
+## Conclusion
+
+AI coding agents are likely to transform software development rather than completely replace programmers. Human developers remain responsible for software design, security, and quality control.
+
+## References
+
+- https://github.com/features/copilot
+- https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+- https://docs.github.com/en/copilot
