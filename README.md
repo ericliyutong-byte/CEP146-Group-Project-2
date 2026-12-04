@@ -12,7 +12,7 @@ Eric  125979260
 
 Francis 030332159
 
-Kinston 
+Kingston 
 
 Sukhmannat
 
