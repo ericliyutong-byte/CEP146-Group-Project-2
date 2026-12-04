@@ -7,7 +7,6 @@ This project explores how autonomous AI coding agents are changing software deve
 ## Team Members
 
 | Name | Student Number |
-|---|---|---|
 | Eric Li | 125979260 |
 | Francis | TBD | 
 | Kinston | TBD |
