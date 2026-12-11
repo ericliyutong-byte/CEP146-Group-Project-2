@@ -2,33 +2,43 @@
 
 ## Project Overview
 
-This project explores how autonomous AI coding agents are changing software development. We discuss recent developments in AI programming tools, their benefits, limitations, and potential impact on software development careers.
+This project explores how autonomous AI coding agents are changing software development. We discuss recent developments in AI programming tools—including GitHub Universe 2026 releases such as Copilot Fusion, Copilot Projects, and Copilot Automations—alongside their benefits, limitations, and potential impact on software development careers.
 
 ## Team Members
 
-Name  Student Number 
-
-Eric  125979260 
-
-Francis 030332159
-
-Kingston 
-
-Sukhmannat
+| Name | Student Number |
+| :--- | :--- |
+| Eric | 125979260 |
+| Francis | 030332159 |
+| Kingston | [Add Student Number] |
+| Sukhmannat | [Add Student Number] |
 
 ## YouTube Presentation
 
-Link: 
+* **Video Link (Public):** [Paste Public YouTube URL Here Once Uploaded]
 
-## Project Materials
+## Key Research Findings
 
-- Research Notes
-- Presentation Script (`presentation-materials/script.md`)
-- Presentation Slides (`presentation-materials/`) *(In progress)*
+* **Shift to Autonomous Workflows:** Tools announced at GitHub Universe 2026 (such as Copilot Fusion, Copilot Projects, and Copilot Automations) enable AI agents to examine codebases, write edits, run automated tests, and prepare pull requests across entire repositories rather than only suggesting single lines of code.
+* **Productivity Gains vs. Real-World Slowdowns:** While AI agents accelerate repetitive coding, testing, and onboarding for beginners, a July 2025 METR randomized controlled trial of 16 experienced open-source developers across 246 tasks found that early-2025 AI tools actually increased completion time by 19% due to prompting and review overhead.
+* **Role Transformation Over Replacement:** AI-generated code still carries risks of subtle bugs, security vulnerabilities, and developer overdependence, meaning future software engineers will shift toward software architecture, cybersecurity, code auditing, and supervising AI agents rather than being replaced entirely.
+
+## Project Deliverables & Materials
+
+* [Research Notes](Research%20Notes)
+* [Sources & References](SOURCES.md)
+* [Presentation Script](presentation-materials/script.md)
+* [Presentation Materials](presentation-materials/)
+* [AI Evaluation — Model 1](ai-evaluation/ai-model-1.md)
+* [AI Evaluation — Model 2](ai-evaluation/ai-model-2.md)
+* [Project Reflection](reflection.md)
 
 ## Final Discussion Question
+
 > **As AI coding agents take over more routine programming tasks, how should computer science education and entry-level developer training change to prepare future software engineers?**
 
 ## Collaboration
 
-Our team uses GitHub Issues, branches, pull requests, and discussions to manage project development.
+Our team uses GitHub Issues, branches, pull requests, and Discussions to coordinate tasks, track research, and engage with peer groups.
+
+
