@@ -1,34 +1,35 @@
 # Group Reflection & AI Usage Log
 
-## Part A: Project Experience & Teamwork
+## Part A: Reflection on AI Grading
 
-### A1. Topic Selection & Research Process
-*(Explain why our group chose autonomous AI coding agents, how we found credible recent sources, and what surprised us most.)*
+### A1. Grades and Feedback Comparison
+*(Compare the scores and main feedback points from AI Model 1 and AI Model 2 across each rubric category.)*
 
-### A2. Team Collaboration & GitHub Workflow
-*(Reflect on how our group divided tasks, used GitHub Issues, branches, Pull Requests, and Discussions, and resolved any challenges.)*
+### A2. Agreement or Disagreement with the AI Grades
+*(Explain honestly where your team agrees or disagrees with the scores and critiques given by both AI models.)*
 
-### A3. Video Production & Presentation Decisions
-*(Describe how we structured our 2:30–3:00 minute script, balanced speaking roles across all 4 members, and designed our final discussion question.)*
+### A3. Accuracy of AI Evaluation vs. the Rubric
+*(Evaluate how accurately each AI applied the CEP 146 grading rubric to your GitHub repository and YouTube video.)*
 
-### A4. Key Challenges & How We Overcame Them
-*(Discuss any technical, scheduling, or research obstacles we faced and how our team worked together to solve them.)*
+### A4. What the AI Models Missed or Misunderstood
+*(Identify any details in your repository, commit history, or presentation that the AI models overlooked or misinterpreted.)*
 
-### A5. Lessons Learned About AI's Societal Impact
-*(Summarize our main takeaways regarding how AI coding agents are changing software development, security, and education.)*
+### A5. How AI Feedback Could Improve Our Project
+*(Describe specific improvements your group made—or would make—based on the constructive feedback from the two AI evaluations.)*
 
 ---
 
-## Part B: Critical Reflection on AI Tool Usage
+## Part B: Reflection on AI Usage During Research & Development
 
-### B1. Which AI Tools We Used & For What Tasks
-*(List every AI tool used during the project—such as Gemini, ChatGPT, or Claude—and explain specifically how each was used, e.g., outlining the video script, formatting Markdown templates, and running final grading evaluations.)*
+### B1. How We Used AI Tools During Research and Preparation
+*(Explain which AI tools your team used to brainstorm, structure `README.md`, draft `script.md`, or summarize research notes.)*
 
-### B2. Accuracy, Limitations & Verification
-*(Describe any mistakes, outdated details, or generic outputs the AI produced, and how our team fact-checked and edited them.)*
+### B2. Specific Examples Where AI Was Helpful
+*(Give concrete examples of how AI saved time, clarified technical concepts like GitHub Copilot agents, or improved organization.)*
 
-### B3. Insights From the Two AI Grading Evaluations
-*(Compare the feedback and scores received from AI Model 1 and AI Model 2, noting what they agreed on and any improvements we made based on their critique.)*
+### B3. Specific Examples Where AI Was Wrong, Unhelpful, or Misleading
+*(Provide specific examples where AI generated inaccurate details, outdated info, or generic text that your team had to fix.)*
 
-### B4. Ethical Considerations & Academic Integrity
-*(Explain how we ensured our final work remained authentic, followed all rules—such as using 100% real human voices in the video—and maintained human oversight over AI assistance.)*
+### B4. How We Verified Facts and Maintained Academic Integrity
+*(Explain how your team cross-checked AI outputs against credible primary sources in `SOURCES.md` and ensured all final work and spoken lines were your own.)*
+
