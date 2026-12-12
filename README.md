@@ -17,7 +17,10 @@ This project explores how autonomous AI coding agents are changing software deve
 
 * **Video Link (Public):** [Paste Public YouTube URL Here Once Uploaded]                           
 
-Speaker 2 — Francis [https://www.youtube.com/watch?v=p37lPP1ocig]
+— Speaker 1 — Eric
+— Speaker 2 — Francis [https://www.youtube.com/watch?v=p37lPP1ocig]
+— Speaker 3 — Kingston
+— Speaker 4 — Sukhmannat
 
 ## Key Research Findings
 
