@@ -15,7 +15,9 @@ This project explores how autonomous AI coding agents are changing software deve
 
 ## YouTube Presentation
 
-* **Video Link (Public):** [Paste Public YouTube URL Here Once Uploaded]
+* **Video Link (Public):** [Paste Public YouTube URL Here Once Uploaded]                           
+
+Speaker 2 — Francis [https://www.youtube.com/watch?v=p37lPP1ocig]
 
 ## Key Research Findings
 
