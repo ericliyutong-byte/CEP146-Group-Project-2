@@ -11,7 +11,7 @@ This project explores how autonomous AI coding agents are changing software deve
 | Eric | 125979260 |
 | Francis | 030332159 |
 | Kingston | [Add Student Number] |
-| Sukhmannat | [Add Student Number] |
+| Sukhmannat | 112437256 |
 
 ## YouTube Presentation
 
