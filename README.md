@@ -22,6 +22,10 @@ This project explores how autonomous AI coding agents are changing software deve
 * **Speaker 3 — Kingston:** *[Pending upload]*
 * **Speaker 4 — Sukhmannat:** *[Pending upload]*
 
+### Submission Note
+All four group members (**Eric Li**, **Francis Iacono**, **Kingston Chin**, and **Sukhmannat Singh Malhi**) contributed to the research, repository files, and presentation work. Please note that we experienced technical issues with the group video upload, and the available presentation materials are located in the `presentation-materials` folder.
+
+
 ## Key Research Findings
 
 * **Shift to Autonomous Workflows:** Tools announced at GitHub Universe 2026 (such as Copilot Fusion, Copilot Projects, and Copilot Automations) enable AI agents to examine codebases, write edits, run automated tests, and prepare pull requests across entire repositories rather than only suggesting single lines of code.
